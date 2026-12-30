@@ -1,0 +1,20 @@
+{
+  "name": "platform-monthly",
+  "amount": 5000.0,
+  "reset_period": "MONTHLY",
+  "alert_thresholds": [50, 150],
+  "as_of": "2026-12-20",
+  "days_in_period": 31,
+  "spend_to_date": 4200.0,
+  "cost_anomaly_monitor": {
+    "enabled": false,
+    "subscriptions": 0
+  },
+  "services": [
+    {"name": "compute", "spend": 2100.0},
+    {"name": "objectstorage", "spend": 850.0},
+    {"name": "database", "spend": 700.0},
+    {"name": "loadbalancer", "spend": 350.0},
+    {"name": "monitoring", "spend": 200.0}
+  ]
+}
